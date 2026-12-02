@@ -1152,17 +1152,17 @@ border-radius: 12px;
   -->
 
   <!-- DEBUT DES DEUX CHAMPS CÔTE À CÔTE -->
+  <label>Heures supp' (surtout pour Oxa)</label>
   <div class="ligne-champs-cote-cote">
     <div class="groupe-champ">
-      <label for="heureDebut">Début du matin</label>
-      <input type="time" id="debut2" min="07:00" max="20:00" >
+      <input type="time" id="debut3" >
     </div>
     
     <div class="groupe-champ">
-      <label for="heureFin">Fin du matin</label>
-      <input type="time" id="fin2" min="13:00" max="23:59" >
+      <input type="time" id="fin3" >
     </div>
   </div>
+  <small>Si tu fais du travail le soir et tu as réjà rempli le matin et l'après-midi, cette case est prévue pour cet effet.</small>
   <!-- FIN DES DEUX CHAMPS CÔTE À CÔTE -->
   
   
@@ -1370,7 +1370,7 @@ border-radius: 12px;
 <div id="message"></div>
 
 <script>
-const scriptURL = "https://script.google.com/macros/s/AKfycbzWHO32wmCWfZ7hVQ_gUzGq1ZvKU1U5u1NIJAC4-KvPeEs5b2DZLoRwxTY6ioAZscVR/exec";
+const scriptURL = "https://script.google.com/macros/s/AKfycbyy5Lb9AN4Jc4-fSqdJh9VnQBMH2fK21IDkdKmx-EF3yNoSn3ziWHzLYfIM0y6eHuqg/exec";
 
 function showForm(type) {
   // Masquage propre de tous les blocs
@@ -1418,6 +1418,8 @@ function sendHeures() {
     fin1: document.getElementById("fin1").value,
     debut2: document.getElementById("debut2").value,
     fin2: document.getElementById("fin2").value,
+    debut3: document.getElementById("debut3").value,
+    fin3: document.getElementById("fin3").value,
     //details: document.getElementById("detailsHeures").value,
     maladie: document.getElementById("maladie").checked ? 1 : 0,
     congeMenstruel: document.getElementById("congeMenstruel").checked ? 1 : 0,
