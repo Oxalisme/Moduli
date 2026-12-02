@@ -1106,18 +1106,50 @@ border-radius: 12px;
   <label>Date</label>
   <input type="date" id="dateHeures" required>
 
+  <!-- DEBUT DES DEUX CHAMPS CÔTE À CÔTE -->
+  <div class="ligne-champs-cote-cote">
+    <div class="groupe-champ">
+      <label for="heureDebut">Début du matin</label>
+      <input type="time" id="debut1" min="04:00" max="14:00" >
+    </div>
+    
+    <div class="groupe-champ">
+      <label for="heureFin">Fin du matin</label>
+      <input type="time" id="fin1" min="08:00" max="15:00" >
+    </div>
+  </div>
+  <!-- FIN DES DEUX CHAMPS CÔTE À CÔTE -->
+
+  <!--
   <label>Heure du début (matin)</label>
   <input type="time" id="debut1" min="04:00" max="14:00" >
 
   <label>Heure de fin (matin)</label>
   <input type="time" id="fin1" min="08:00" max="15:00" >
+  -->
 
+    <!-- DEBUT DES DEUX CHAMPS CÔTE À CÔTE -->
+  <div class="ligne-champs-cote-cote">
+    <div class="groupe-champ">
+      <label for="heureDebut">Début du matin</label>
+      <input type="time" id="debut2" min="07:00" max="20:00" >
+    </div>
+    
+    <div class="groupe-champ">
+      <label for="heureFin">Fin du matin</label>
+      <input type="time" id="fin2" min="13:00" max="23:59" >
+    </div>
+  </div>
+  <!-- FIN DES DEUX CHAMPS CÔTE À CÔTE -->
+
+  <!--
   <label>Heure de début (après-midi)</label>
   <input type="time" id="debut2" min="07:00" max="20:00" >
 
   <label>Heure de fin (après-midi)</label>
   <input type="time" id="fin2" min="13:00" max="23:59" >
-
+  -->
+  
   <label>Frais de la journée</label>
   <div class="conteneur-frais-journaliers" style="background-color: transparent; border: 2px solid #016630;">
     <!-- PREMIÈRE LIGNE : km, ticket repas, pique-nique -->
@@ -1174,21 +1206,8 @@ border-radius: 12px;
   <button type="submit" class="btn-envoyer">Envoyer</button>
   <!--
   <button type="button" class="btn-envoyer" onclick="sendHeures()">Envoyer</button>
-  -->
-  <!-- DEBUT DES DEUX CHAMPS CÔTE À CÔTE -->
-  <div class="ligne-champs-cote-cote">
-    <div class="groupe-champ">
-      <label for="heureDebut">Début du matin</label>
-      <input type="time" id="heureDebChant" min="05:00" required>
-    </div>
+  -->  
     
-    <div class="groupe-champ">
-      <label for="heureFin">Fin du matin</label>
-      <input type="time" id="heureFinChant" min="08:00" required>
-    </div>
-  </div>
-  <!-- FIN DES DEUX CHAMPS CÔTE À CÔTE -->
-  
 </form>
 
 <!-- FORMULAIRE COMPLEMENTS -->
