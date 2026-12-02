@@ -1168,7 +1168,9 @@ border-radius: 12px;
   
   <label>Frais de la journée</label>
   <div class="conteneur-frais-journaliers" style="background-color: transparent; border: 2px solid #016630;">
+    
     <!-- PREMIÈRE LIGNE : km, ticket repas, pique-nique -->
+    <!-- 
     <div class="frais-ligne-1">
       <div class="groupe-frais-km">
         <label for="champKm">Kilométrage</label>
@@ -1187,7 +1189,21 @@ border-radius: 12px;
           <span>Oui</span>
         </div>
       </div>
+    </div>  -->
+  
+  <!-- DEBUT DES DEUX CHAMPS CÔTE À CÔTE -->
+  <div class="ligne-champs-cote-cote">
+    <div class="groupe-champ">
+      <label for="heureDebut">Kilométrage</label>
+      <input type="number" id="champKm" placeholder="km">
     </div>
+    
+    <div class="groupe-champ">
+      <label for="heureFin">Ticket repas</label>
+      <input type="number" id="champTicketRepas" placeholder="CHF" step="0.01">
+    </div>
+  </div>
+  <!-- FIN DES DEUX CHAMPS CÔTE À CÔTE -->
 
     <!-- DEUXIÈME LIGNE : achats autres dynamiques -->
     <label>Autres achats</label>
@@ -1204,6 +1220,7 @@ border-radius: 12px;
     </div>
   </div>
 
+  <!--
   <div class="ligne-champs-cote-cote" style="background-color: transparent; border: 2px solid #016630 !important; padding: 10px; border-radius: 12px; align-items: center">
     <div class="group-champs">
       <label style="display: flex; align-items: center; font-weight: normal; margin-top: 5px;">
@@ -1218,6 +1235,20 @@ border-radius: 12px;
       </label>
     </div>
   </div>
+  -->
+  <label>Indemnités</label>
+  <div style="background-color: transparent; border: 2px solid #016630;">
+  <label style="display: flex; align-items: center; font-weight: normal; margin-top: 5px;">
+    <input type="checkbox" id="maladie" style="width: auto; margin: 0 10px 0 0;">
+    Maladie
+  </label><label style="display: flex; align-items: center; font-weight: normal; margin-top: 5px;">
+    <input type="checkbox" id="congeMenstruel" style="width: auto; margin: 0 10px 0 0;">
+    PLS menstruelle
+  </label>
+  <label style="display: flex; align-items: center; font-weight: normal; margin-top: 5px;">
+    <input type="checkbox" id="champPicnic" style="width: auto; margin: 0 10px 0 0;">
+    Pique-nique
+  </label>
   
   <button type="submit" class="btn-envoyer">Envoyer</button>
   <!--
