@@ -1319,7 +1319,9 @@ border-radius: 12px;
     </div>
   </div>
 
+  <!--ça donne hyper bien sur ordi mais pas sur mobile-->
   <!-- DEBUT DES DEUX CHAMPS CÔTE À CÔTE -->
+  <!--
   <label>Date de début et de fin de la période</label>
   <div class="ligne-champs-cote-cote">
     <div class="groupe-champ">
@@ -1330,15 +1332,14 @@ border-radius: 12px;
       <input type="date" id="dateFinComp" required>
     </div>
   </div>
+  -->
   <!-- FIN DES DEUX CHAMPS CÔTE À CÔTE -->
 
-  <!--
-  <label>Date de début de la période</label>
+  <label>Début et fin de la période</label>
   <input type="date" id="dateDebComp" required>
 
-  <label>Date de fin de la période</label>
+  <!-- <label>Date de fin de la période</label> -->
   <input type="date" id="dateFinComp" required>
-  -->
   
   <button type="submit" class="btn-envoyer">Générer le rapport</button>
 
@@ -1414,7 +1415,7 @@ border-radius: 12px;
 <div id="message"></div>
 
 <script>
-const scriptURL = "https://script.google.com/macros/s/AKfycbyy5Lb9AN4Jc4-fSqdJh9VnQBMH2fK21IDkdKmx-EF3yNoSn3ziWHzLYfIM0y6eHuqg/exec";
+const scriptURL = "https://script.google.com/macros/s/AKfycbxh6GcihYt-mJBsmzy2uwqNPc4Gv0NgIfm9otzt4lefuuUsKPGVV5YQOdRn8SrMOdHP/exec";
 
 function showForm(type) {
   // Masquage propre de tous les blocs
