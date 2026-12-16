@@ -921,6 +921,7 @@ border-radius: 12px;
         <option value="sam_hannes">Sam Lebelge</option>
         -->
     <option value="sam_evequoz">Sam</option>
+    <option value="virginie">Virginie</option>    
     <option value="other">AUTRE (précise cette info dans le champs ci-dessous)</option>
   </select>
   <!--
@@ -1095,6 +1096,7 @@ border-radius: 12px;
     <option value="sam_hannes">Sam Lebelge</option>
     -->
     <option value="sam_evequoz">Sam</option>
+    <option value="virginie">Virginie</option>   
     <option value="other">AUTRE (précise cette info dans le champs Détails)</option>
   </select>
   <!--
@@ -1286,6 +1288,7 @@ border-radius: 12px;
         <option value="oxa">Oxalis</option>
         <option value="sam_hannes">Sam Hannes</option>
         <option value="sam_evequoz">Sam Evéquoz</option>
+        <option value="virginie">Virginie</option>    
       </select>
     </div>
   
@@ -2057,6 +2060,7 @@ const listeColleguesCalendrier = [
   { id: "oxa", nom: "Oxalis", actif: true },
   { id: "sam_hannes", nom: "Sam Hannes", actif: false }, // Exemple masqué
   { id: "sam_evequoz", nom: "Sam Evéquoz", actif: true }
+  { id: "virginie", nom: "Virginie", actif: true }
 ];
 
 let boutonPrenomActif = null;
@@ -2085,8 +2089,22 @@ function initialiserCalendrier() {
   // On filtre uniquement les collègues actifs
   const colleguesActifs = listeColleguesCalendrier.filter(col => col.actif === true);
 
-  const listeCollegues = ["Alu", "Delphine", "Ellio", "Gabriel", "Greg", "Juan",
-    "Laura", "Laure", "Mickaël", "Nico", "Oxalis", "Sam Hannes", "Sam Evéquoz"];
+  const listeCollegues = [
+  { id: "alu", nom: "Alu", actif: true },
+  { id: "delphine", nom: "Delphine", actif: true },
+  { id: "ellio", nom: "Ellio", actif: true },
+  { id: "gabriel", nom: "Gabriel", actif: false },
+  { id: "greg", nom: "Greg", actif: true },
+  { id: "juan", nom: "Juan", actif: true },
+  { id: "laura", nom: "Laura", actif: false }, // Exemple masqué, passez à true pour réafficher
+  { id: "laure", nom: "Laure", actif: true },
+  { id: "mickael", nom: "Mickaël", actif: true },
+  { id: "nico", nom: "Nico", actif: true },
+  { id: "oxa", nom: "Oxalis", actif: true },
+  { id: "sam_hannes", nom: "Sam Hannes", actif: false }, // Exemple masqué
+  { id: "sam_evequoz", nom: "Sam Evéquoz", actif: true }
+  { id: "virginie", nom: "Virginie", actif: false }
+];
   const joursSemaine = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi"];
 
   let optionsCollegues = `<option value="">Ton nom</option>`;
